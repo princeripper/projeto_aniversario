@@ -1,0 +1,13 @@
+@use 'variables';
+
+@use 'blocks/hero';
+@use 'blocks/contador';
+@use 'blocks/sobre';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+    color: variables.$textoPrincipal;
+}

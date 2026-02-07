@@ -1,0 +1,21 @@
+@use '../variables';
+
+#contador {
+    font-size: 28px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity .3s ease, transform .3s ease;
+
+    b {
+        font-weight: 700;
+        color: variables.$corPrincipal;
+        margin: 0 2px;
+    }
+
+    &.contador--ativo {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

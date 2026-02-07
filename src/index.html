@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Aniversário</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="./styles/main.scss">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero__background"></div>
+        <div class="hero__overlay"></div>
+    <div class="hero__content" data-aos="fade-up"  data-aos-duration="900">
+        <h1 class="hero__title">Nosso aniversário está próximo 🎉!</h1>
+        <p class="hero__text">
+            Restam apenas <span id="contador"></span> para nossa festa.
+        </p>
+        <div class="hero__footer" data-aos="fade-down">
+            <div class="hero__info">
+                <b>Local</b>
+                <span class="hero__info__item">Minha casa 🏡</span>
+            </div>
+            <div class="hero__info">
+                <b>Quando</b>
+                <span class="hero__info__item">16 de Abril</span>
+            </div>
+            <button class="hero__button">
+                Confirmar presença
+            </button>
+        </div>
+    </div>
+    </header>
+    <section class="sobre">
+        <div class="sobre__background"></div>
+        <div class="sobre__overlay"></div>
+
+        <div class="sobre__content" data-aos="fade-down" data-aos-duration="1250" data-aos-delay="200" data-aos-easing="ease-out-cubic">
+
+            <div class="sobre__container">
+                <h1 class="sobre__title">Sobre o evento</h1>
+                <p class="sobre__text">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deserunt nulla dolor doloribus eum itaque ducimus voluptas minus quae vitae, quo ipsum id,
+                    dolorum labore! Necessitatibus expedita aliquid assumenda fugit libero.
+                </p>
+            </div>
+
+            <div class="sobre__item sobre__item--image-left">
+                <div class="sobre__imagem" data-aos="fade-right" data-aos-duration="950">
+                    <img src="./images/area_de_lazer_piscina.jpeg" alt="Area de Lazer">
+                </div>
+                <div class="sobre__conteudo">
+                    <h2 class="sobre__title">Área de Lazer</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore id magnam porro excepturi molestiae maiores.
+                        Ipsam esse expedita odio debitis vero assumenda nihil iusto quae eligendi nemo. Saepe, aperiam cum.
+                    </p>
+                </div>
+            </div>
+
+            <div class="sobre__item">
+                <div class="sobre__imagem" data-aos="fade-right" data-aos-duration="950">
+                    <img src="./images/salao_de_jogos.jpg" alt="Salão de Jogos">
+                </div>
+                <div class="sobre__conteudo">
+                    <h2 class="sobre__title">Salão de Jogos</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic vel veritatis quaerat, eum mollitia sunt totam molestiae ipsum id blanditiis
+                        praesentium eos earum quis maiores molestias consequuntur at ullam culpa?
+                    </p>
+                </div>
+            </div>
+
+            <div class="sobre__item sobre__item--image-left">
+                <div class="sobre__imagem" data-aos="fade-left" data-aos-duration="950"> 
+                    <img src="./images/sala_gamer.jpg" alt="Sala Gamer">
+                </div>
+                <div class="sobre__conteudo">
+                    <h2 class="sobre__title">Sala Gamer</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi laudantium voluptas id quae deserunt laboriosam rem eveniet aliquam repellendus
+                        excepturi quibusdam sapiente repudiandae minus at, nulla, sed obcaecati, et a!
+                    </p>
+                </div>
+            </div>
+    </section>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>
